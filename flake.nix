@@ -15,6 +15,11 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
+    # Separate nixpkgs pin for Discord so it can be bumped on its own:
+    #   nix flake update nixpkgs-master
+    # Tracks master (not nixos-unstable) to get Vesktop updates as soon as they merge.
+    nixpkgs-master.url = "github:nixos/nixpkgs/master";
+
     flake-parts.url = "github:hercules-ci/flake-parts";
 
     disko = {

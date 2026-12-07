@@ -7,6 +7,7 @@
 }:
 let
   wrappedPkgs = var.libInputs.self.packages.${pkgs.stdenv.hostPlatform.system};
+  masterPkgs = var.libInputs.nixpkgs-master.legacyPackages.${pkgs.stdenv.hostPlatform.system};
   obsCfg = config.modules.apps.obs;
 in
 {
@@ -69,7 +70,7 @@ in
 
           spotify
           firefox
-          vesktop
+          masterPkgs.vesktop
           feishin
           obsidian
           godot
