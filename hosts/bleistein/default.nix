@@ -104,4 +104,6 @@ in
       cups-browsed
     ];
   };
+
+  users.users.dylan.extraGroups = [ "dialout" ];
 }
