@@ -244,6 +244,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-master": {
+      "locked": {
+        "lastModified": 1796921448,
+        "narHash": "sha256-S19i2I6/Ng5p+wRqoWQo7+oSvwsAcJV1T/j2OmDglPI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "afcc6a963697d1c6dfc34e40c3d1f63a76b23b39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1784497964,
@@ -438,6 +454,7 @@
         "nix-claude-code": "nix-claude-code",
         "nix-virt": "nix-virt",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-master": "nixpkgs-master",
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
         "plugins-lze": "plugins-lze",

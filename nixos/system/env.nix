@@ -79,6 +79,13 @@ in
         enableAllTerminfo = true;
       };
 
+      # Terminal=true desktop entries (e.g. nvim.desktop) launch via
+      # xdg-terminal-exec, which GLib/Nautilus check first
+      xdg.terminal-exec = {
+        enable = true;
+        settings.default = [ "kitty.desktop" ];
+      };
+
       # setuid fusermount wrapper so unprivileged users can run sshfs
       programs.fuse.enable = true;
 
